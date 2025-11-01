@@ -1,0 +1,11 @@
+services:
+  hello_world_web:
+    build:
+      context: .
+      dockerfile: ./docker/Dockerfile
+    container_name: hello_world_web
+    hostname: hello_world_web
+    ports:
+      - "8008:80"
+    volumes:
+      - .:/var/www/html
